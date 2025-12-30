@@ -1,0 +1,11 @@
+{
+  "prompt": "A futuristic drone navigating through a city skyline with glowing circuit patterns, rendered in a cinematic photo style with soft light and a muted silver palette. no text, no logos, no labels, no watermark, no symbols, no icons",
+  "full_prompt": "high quality, ultra detailed, sharp focus, professional lighting, cinematic composition, 8k, realistic, A futuristic drone navigating through a city skyline with glowing circuit patterns, rendered in a cinematic photo style with soft light and a muted silver palette. no text, no logos, no labels, no watermark, no symbols, no icons",
+  "negative_prompt": "low quality, blurry, noisy, deformed, bad anatomy, extra fingers, extra limbs, watermark, text, logo",
+  "steps": 30,
+  "guidance": 7.5,
+  "width": 1024,
+  "height": 1024,
+  "seed": null,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0"
+}

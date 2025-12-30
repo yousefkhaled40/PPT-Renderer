@@ -1,0 +1,11 @@
+{
+  "prompt": "A vibrant cityscape with autonomous vehicles, smart home devices, and healthcare robots in motion. Wide-angle composition, realistic photo style, warm and cool color contrast. High detail, clean quality. no text, no logos, no labels, no watermark, no symbols, no icons",
+  "full_prompt": "high quality, ultra detailed, sharp focus, professional lighting, cinematic composition, 8k, realistic, A vibrant cityscape with autonomous vehicles, smart home devices, and healthcare robots in motion. Wide-angle composition, realistic photo style, warm and cool color contrast. High detail, clean quality. no text, no logos, no labels, no watermark, no symbols, no icons",
+  "negative_prompt": "low quality, blurry, noisy, deformed, bad anatomy, extra fingers, extra limbs, watermark, text, logo",
+  "steps": 30,
+  "guidance": 7.5,
+  "width": 1024,
+  "height": 1024,
+  "seed": null,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0"
+}

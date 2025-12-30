@@ -1,0 +1,553 @@
+{
+  "presentation": {
+    "dimensions": {
+      "width": 13.33,
+      "height": 7.5,
+      "unit": "inches"
+    }},
+    "slides": [
+      {
+        "slide_number": 1,
+        "source_slide_index": 0,
+        "layout_type": "title",
+        "elements": [
+          {
+            "id": "title_shape_1",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rounded_rectangle",
+            "text": "{{TITLE}}",
+            "position": {
+              "x": 0.5,
+              "y": 0.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 12.33,
+              "height": 2.5,
+              "unit": "inches"
+            },
+            "fill": {
+              "color": "#FFFFFF",
+              "opacity": 1.0
+            },
+            "line": {
+              "color": "#000000",
+              "width": 0.1,
+              "opacity": 1.0
+            },
+            "text_style": {
+              "font_family": "Segoe UI",
+              "font_size": 48,
+              "bold": true,
+              "italic": false,
+              "underline": false,
+              "color": "#2A323C",
+              "align": "center",
+              "valign": "middle",
+              "line_spacing": 1.2,
+              "margin": {
+                "top": 0.5,
+                "right": 0.0,
+                "bottom": 0.5,
+                "left": 0.0,
+                "unit": "inches"
+              }
+            }
+          },
+          {
+            "id": "content_shape_1",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rounded_rectangle",
+            "text": "{{CONTENT}}",
+            "position": {
+              "x": 0.5,
+              "y": 3.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 12.33,
+              "height": 3.5,
+              "unit": "inches"
+            },
+            "fill": {
+              "color": "#F5F8FA",
+              "opacity": 1.0
+            },
+            "line": {
+              "color": "#000000",
+              "width": 0.1,
+              "opacity": 1.0
+            },
+            "text_style": {
+              "font_family": "Segoe UI",
+              "font_size": 24,
+              "bold": false,
+              "italic": false,
+              "underline": false,
+              "color": "#2A323C",
+              "align": "left",
+              "valign": "top",
+              "line_spacing": 1.2,
+              "margin": {
+                "top": 0.5,
+                "right": 0.0,
+                "bottom": 0.5,
+                "left": 0.0,
+                "unit": "inches"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "slide_number": 2,
+        "source_slide_index": 1,
+        "layout_type": "bullet",
+        "elements": [
+          {
+            "id": "title_shape_2",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rounded_rectangle",
+            "text": "{{TITLE}}",
+            "position": {
+              "x": 0.5,
+              "y": 0.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.33,
+              "height": 2.5,
+              "unit": "inches"
+            },
+            "fill": {
+              "color": "#FFFFFF",
+              "opacity": 1.0
+            },
+            "line": {
+              "color": "#000000",
+              "width": 0.1,
+              "opacity": 1.0
+            },
+            "text_style": {
+              "font_family": "Segoe UI",
+              "font_size": 36,
+              "bold": true,
+              "italic": false,
+              "underline": false,
+              "color": "#2A323C",
+              "align": "center",
+              "valign": "middle",
+              "line_spacing": 1.2,
+              "margin": {
+                "top": 0.5,
+                "right": 0.0,
+                "bottom": 0.5,
+                "left": 0.0,
+                "unit": "inches"
+              }
+            }
+          },
+          {
+            "id": "content_shape_2",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rounded_rectangle",
+            "text": "{{CONTENT}}",
+            "position": {
+              "x": 7.5,
+              "y": 3.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 5.33,
+              "height": 3.5,
+              "unit": "inches"
+            },
+            "fill": {
+              "color": "#F5F8FA",
+              "opacity": 1.0
+            },
+            "line": {
+              "color": "#000000",
+              "width": 0.1,
+              "opacity": 1.0
+            },
+            "text_style": {
+              "font_family": "Segoe UI",
+              "font_size": 20,
+              "bold": false,
+              "italic": false,
+              "underline": false,
+              "color": "#2A323C",
+              "align": "left",
+              "valign": "top",
+              "line_spacing": 1.2,
+              "margin": {
+                "top": 0.5,
+                "right": 0.0,
+                "bottom": 0.5,
+                "left": 0.0,
+                "unit": "inches"
+              }
+            }
+          },
+          {
+            "id": "image_2",
+            "type": "image",
+            "source": "file",
+            "image_prompt": "A futuristic network of glowing nodes forming a brain-like structure with circuit patterns, rendered in a minimalist illustration style with soft light and a muted blue palette. no text, no logos, no labels, no watermark, no symbols, no icons",
+            "position": {
+              "x": 7.5,
+              "y": 0.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 5.33,
+              "height": 6.5,
+              "unit": "inches"
+            },
+            "path": "generated_images/20251225_132154_A_futuristic_network_of_glowing_nodes_forming_a_br.png"
+          }
+        ]
+      },
+      {
+        "slide_number": 3,
+        "source_slide_index": 2,
+        "layout_type": "comparison",
+        "elements": [
+          {
+            "id": "title_shape_3",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rounded_rectangle",
+            "text": "{{TITLE}}",
+            "position": {
+              "x": 0.5,
+              "y": 0.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.33,
+              "height": 2.5,
+              "unit": "inches"
+            },
+            "fill": {
+              "color": "#FFFFFF",
+              "opacity": 1.0
+            },
+            "line": {
+              "color": "#000000",
+              "width": 0.1,
+              "opacity": 1.0
+            },
+            "text_style": {
+              "font_family": "Segoe UI",
+              "font_size": 36,
+              "bold": true,
+              "italic": false,
+              "underline": false,
+              "color": "#2A323C",
+              "align": "center",
+              "valign": "middle",
+              "line_spacing": 1.2,
+              "margin": {
+                "top": 0.5,
+                "right": 0.0,
+                "bottom": 0.5,
+                "left": 0.0,
+                "unit": "inches"
+              }
+            }
+          },
+          {
+            "id": "content_shape_3",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rounded_rectangle",
+            "text": "{{CONTENT}}",
+            "position": {
+              "x": 7.5,
+              "y": 3.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 5.33,
+              "height": 3.5,
+              "unit": "inches"
+            },
+            "fill": {
+              "color": "#F5F8FA",
+              "opacity": 1.0
+            },
+            "line": {
+              "color": "#000000",
+              "width": 0.1,
+              "opacity": 1.0
+            },
+            "text_style": {
+              "font_family": "Segoe UI",
+              "font_size": 18,
+              "bold": false,
+              "italic": false,
+              "underline": false,
+              "color": "#2A323C",
+              "align": "left",
+              "valign": "top",
+              "line_spacing": 1.2,
+              "margin": {
+                "top": 0.5,
+                "right": 0.0,
+                "bottom": 0.5,
+                "left": 0.0,
+                "unit": "inches"
+              }
+            }
+          },
+          {
+            "id": "image_3",
+            "type": "image",
+            "source": "file",
+            "image_prompt": "A split-screen visualization showing a futuristic robot on the left with glowing circuitry and a traditional computer interface on the right, rendered in a cyberpunk style with high contrast and neon accents. no text, no logos, no labels, no watermark, no symbols, no icons",
+            "position": {
+              "x": 0.5,
+              "y": 3.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.33,
+              "height": 3.5,
+              "unit": "inches"
+            },
+            "path": "generated_images/20251225_132229_A_splitscreen_visualization_showing_a_futuristic_.png"
+          }
+        ]
+      },
+      {
+        "slide_number": 4,
+        "source_slide_index": 3,
+        "layout_type": "paragraph",
+        "elements": [
+          {
+            "id": "title_shape_4",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rounded_rectangle",
+            "text": "{{TITLE}}",
+            "position": {
+              "x": 0.5,
+              "y": 0.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.33,
+              "height": 2.5,
+              "unit": "inches"
+            },
+            "fill": {
+              "color": "#FFFFFF",
+              "opacity": 1.0
+            },
+            "line": {
+              "color": "#000000",
+              "width": 0.1,
+              "opacity": 1.0
+            },
+            "text_style": {
+              "font_family": "Segoe UI",
+              "font_size": 36,
+              "bold": true,
+              "italic": false,
+              "underline": false,
+              "color": "#2A323C",
+              "align": "center",
+              "valign": "middle",
+              "line_spacing": 1.2,
+              "margin": {
+                "top": 0.5,
+                "right": 0.0,
+                "bottom": 0.5,
+                "left": 0.0,
+                "unit": "inches"
+              }
+            }
+          },
+          {
+            "id": "content_shape_4",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rounded_rectangle",
+            "text": "{{CONTENT}}",
+            "position": {
+              "x": 7.5,
+              "y": 3.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 5.33,
+              "height": 3.5,
+              "unit": "inches"
+            },
+            "fill": {
+              "color": "#F5F8FA",
+              "opacity": 1.0
+            },
+            "line": {
+              "color": "#000000",
+              "width": 0.1,
+              "opacity": 1.0
+            },
+            "text_style": {
+              "font_family": "Segoe UI",
+              "font_size": 18,
+              "bold": false,
+              "italic": false,
+              "underline": false,
+              "color": "#2A323C",
+              "align": "left",
+              "valign": "top",
+              "line_spacing": 1.2,
+              "margin": {
+                "top": 0.5,
+                "right": 0.0,
+                "bottom": 0.5,
+                "left": 0.0,
+                "unit": "inches"
+              }
+            }
+          },
+          {
+            "id": "image_4",
+            "type": "image",
+            "source": "file",
+            "image_prompt": "A futuristic drone navigating through a city skyline with glowing circuit patterns, rendered in a cinematic photo style with soft light and a muted silver palette. no text, no logos, no labels, no watermark, no symbols, no icons",
+            "position": {
+              "x": 0.5,
+              "y": 3.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.33,
+              "height": 3.5,
+              "unit": "inches"
+            },
+            "path": "generated_images/20251225_132306_A_futuristic_drone_navigating_through_a_city_skyli.png"
+          }
+        ]
+      },
+      {
+        "slide_number": 5,
+        "source_slide_index": 4,
+        "layout_type": "paragraph",
+        "elements": [
+          {
+            "id": "title_shape_5",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rounded_rectangle",
+            "text": "{{TITLE}}",
+            "position": {
+              "x": 0.5,
+              "y": 0.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.33,
+              "height": 2.5,
+              "unit": "inches"
+            },
+            "fill": {
+              "color": "#FFFFFF",
+              "opacity": 1.0
+            },
+            "line": {
+              "color": "#000000",
+              "width": 0.1,
+              "opacity": 1.0
+            },
+            "text_style": {
+              "font_family": "Segoe UI",
+              "font_size": 36,
+              "bold": true,
+              "italic": false,
+              "underline": false,
+              "color": "#2A323C",
+              "align": "center",
+              "valign": "middle",
+              "line_spacing": 1.2,
+              "margin": {
+                "top": 0.5,
+                "right": 0.0,
+                "bottom": 0.5,
+                "left": 0.0,
+                "unit": "inches"
+              }
+            }
+          },
+          {
+            "id": "content_shape_5",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rounded_rectangle",
+            "text": "{{CONTENT}}",
+            "position": {
+              "x": 7.5,
+              "y": 3.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 5.33,
+              "height": 3.5,
+              "unit": "inches"
+            },
+            "fill": {
+              "color": "#F5F8FA",
+              "opacity": 1.0
+            },
+            "line": {
+              "color": "#000000",
+              "width": 0.1,
+              "opacity": 1.0
+            },
+            "text_style": {
+              "font_family": "Segoe UI",
+              "font_size": 18,
+              "bold": false,
+              "italic": false,
+              "underline": false,
+              "color": "#2A323C",
+              "align": "left",
+              "valign": "top",
+              "line_spacing": 1.2,
+              "margin": {
+                "top": 0.5,
+                "right": 0.0,
+                "bottom": 0.5,
+                "left": 0.0,
+                "unit": "inches"
+              }
+            }
+          },
+          {
+            "id": "image_5",
+            "type": "image",
+            "source": "file",
+            "image_prompt": "A smart home interface with glowing elements and a futuristic cityscape in the background, rendered in a 3D render style with high contrast and a vibrant color palette. no text, no logos, no labels, no watermark, no symbols, no icons",
+            "position": {
+              "x": 0.5,
+              "y": 3.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.33,
+              "height": 3.5,
+              "unit": "inches"
+            },
+            "path": "generated_images/20251225_132342_A_smart_home_interface_with_glowing_elements_and_a.png"
+          }
+        ]
+      }
+    ]
+  }

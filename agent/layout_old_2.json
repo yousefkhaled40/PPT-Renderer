@@ -1,0 +1,266 @@
+{
+  "presentation": {
+    "dimensions": {
+      "width": 13.33,
+      "height": 7.5,
+      "unit": "inches"
+    }},
+    "slides": [
+      {
+        "slide_number": 1,
+        "source_slide_index": 0,
+        "layout_type": "title",
+        "elements": [
+          {
+            "id": "title_shape_1",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rounded_rectangle",
+            "text": "{{TITLE}}",
+            "position": {
+              "x": 0,
+              "y": 0.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 13.33,
+              "height": 2.5,
+              "unit": "inches"
+            }
+          },
+          {
+            "id": "content_shape_1",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rounded_rectangle",
+            "text": "{{CONTENT}}",
+            "position": {
+              "x": 0,
+              "y": 3,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 13.33,
+              "height": 4,
+              "unit": "inches"
+            }
+          }
+        ]
+      },
+      {
+        "slide_number": 2,
+        "source_slide_index": 1,
+        "layout_type": "bullet",
+        "elements": [
+          {
+            "id": "title_shape_2",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rectangle",
+            "text": "{{TITLE}}",
+            "position": {
+              "x": 0,
+              "y": 0.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.665,
+              "height": 1.5,
+              "unit": "inches"
+            }
+          },
+          {
+            "id": "content_shape_2",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rectangle",
+            "text": "{{CONTENT}}",
+            "position": {
+              "x": 6.665,
+              "y": 1.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.665,
+              "height": 5.5,
+              "unit": "inches"
+            }
+          },
+          {
+            "id": "image_2",
+            "type": "image",
+            "source": "file",
+            "image_prompt": "A minimalist illustration of interconnected glowing nodes forming a network, with soft light highlighting the connections. Wide shot, flat design style, muted blue and white color palette. High detail, professional quality. no text, no logos, no labels, no watermark, no symbols, no icons",
+            "position": {
+              "x": 0,
+              "y": 1.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.665,
+              "height": 5.5,
+              "unit": "inches"
+            },
+            "path": "/generated_images/logo3.png"
+          }
+        ]
+      },
+      {
+        "slide_number": 3,
+        "source_slide_index": 2,
+        "layout_type": "comparison",
+        "elements": [
+          {
+            "id": "title_shape_3",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rectangle",
+            "text": "{{TITLE}}",
+            "position": {
+              "x": 0,
+              "y": 0.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 13.33,
+              "height": 1.5,
+              "unit": "inches"
+            }
+          },
+          {
+            "id": "content_shape_3",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rectangle",
+            "text": "{{CONTENT}}",
+            "position": {
+              "x": 0,
+              "y": 2,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 13.33,
+              "height": 5,
+              "unit": "inches"
+            }
+          }
+        ]
+      },
+      {
+        "slide_number": 4,
+        "source_slide_index": 3,
+        "layout_type": "paragraph",
+        "elements": [
+          {
+            "id": "title_shape_4",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rectangle",
+            "text": "{{TITLE}}",
+            "position": {
+              "x": 0,
+              "y": 0.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.665,
+              "height": 1.5,
+              "unit": "inches"
+            }
+          },
+          {
+            "id": "content_shape_4",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rectangle",
+            "text": "{{CONTENT}}",
+            "position": {
+              "x": 6.665,
+              "y": 1.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.665,
+              "height": 5.5,
+              "unit": "inches"
+            }
+          },
+          {
+            "id": "image_4",
+            "type": "image",
+            "source": "file",
+            "image_prompt": "A futuristic 3D render of a neural network with glowing pathways, showing adaptive learning patterns. Close-up composition, cinematic photo style, high contrast lighting. Professional quality. no text, no logos, no labels, no watermark, no symbols, no icons",
+            "position": {
+              "x": 0,
+              "y": 1.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.665,
+              "height": 5.5,
+              "unit": "inches"
+            },
+            "path": "/generated_images/logo3.png"
+          }
+        ]
+      },
+      {
+        "slide_number": 5,
+        "source_slide_index": 4,
+        "layout_type": "paragraph",
+        "elements": [
+          {
+            "id": "title_shape_5",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rectangle",
+            "text": "{{TITLE}}",
+            "position": {
+              "x": 0,
+              "y": 0.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.665,
+              "height": 1.5,
+              "unit": "inches"
+            }
+          },
+          {
+            "id": "content_shape_5",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rectangle",
+            "text": "{{CONTENT}}",
+            "position": {
+              "x": 6.665,
+              "y": 1.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.665,
+              "height": 5.5,
+              "unit": "inches"
+            }
+          },
+          {
+            "id": "image_5",
+            "type": "image",
+            "source": "file",
+            "image_prompt": "A vibrant cityscape with autonomous vehicles, smart home devices, and healthcare robots in motion. Wide-angle composition, realistic photo style, warm and cool color contrast. High detail, clean quality. no text, no logos, no labels, no watermark, no symbols, no icons",
+            "position": {
+              "x": 0,
+              "y": 1.5,
+              "unit": "inches"
+            },
+            "size": {
+              "width": 6.665,
+              "height": 5.5,
+              "unit": "inches"
+            },
+            "path": "/generated_images/logo3.png"
+          }
+        ]
+      }
+    ]
+  }

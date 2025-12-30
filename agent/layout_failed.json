@@ -1,0 +1,125 @@
+{
+  "presentation": {},
+    "slides": [
+      {
+        "slide_number": 1,
+        "layout_type": "title",
+        "elements": [
+          {
+            "id": "title_shape_1",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rounded_rectangle",
+            "position": { "x": 2.0, "y": 1.5, "unit": "inches" },
+            "size": { "width": 9.33, "height": 1.0, "unit": "inches" },
+            "fill": { "color": "#FFFFFF", "opacity": 1.0 },
+            "line": { "color": "#000000", "width": 0.1, "opacity": 1.0 }
+          }
+        ]
+      },
+      {
+        "slide_number": 2,
+        "layout_type": "bullet",
+        "elements": [
+          {
+            "id": "title_shape_2",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rounded_rectangle",
+            "position": { "x": 2.0, "y": 1.5, "unit": "inches" },
+            "size": { "width": 9.33, "height": 1.0, "unit": "inches" },
+            "fill": { "color": "#FFFFFF", "opacity": 1.0 },
+            "line": { "color": "#000000", "width": 0.1, "opacity": 1.0 }
+          },
+          {
+            "id": "content_shape_2",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rounded_rectangle",
+            "position": { "x": 2.0, "y": 3.0, "unit": "inches" },
+            "size": { "width": 9.33, "height": 4.5, "unit": "inches" },
+            "fill": { "color": "#FFFFFF", "opacity": 1.0 },
+            "line": { "color": "#000000", "width": 0.1, "opacity": 1.0 }
+          }
+        ]
+      },
+      {
+        "slide_number": 3,
+        "layout_type": "comparison",
+        "elements": [
+          {
+            "id": "title_shape_3",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rounded_rectangle",
+            "position": { "x": 2.0, "y": 1.5, "unit": "inches" },
+            "size": { "width": 9.33, "height": 1.0, "unit": "inches" },
+            "fill": { "color": "#FFFFFF", "opacity": 1.0 },
+            "line": { "color": "#000000", "width": 0.1, "opacity": 1.0 }
+          },
+          {
+            "id": "content_shape_3",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rounded_rectangle",
+            "position": { "x": 2.0, "y": 3.0, "unit": "inches" },
+            "size": { "width": 9.33, "height": 4.5, "unit": "inches" },
+            "fill": { "color": "#FFFFFF", "opacity": 1.0 },
+            "line": { "color": "#000000", "width": 0.1, "opacity": 1.0 }
+          }
+        ]
+      },
+      {
+        "slide_number": 4,
+        "layout_type": "paragraph",
+        "elements": [
+          {
+            "id": "title_shape_4",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rounded_rectangle",
+            "position": { "x": 2.0, "y": 1.5, "unit": "inches" },
+            "size": { "width": 9.33, "height": 1.0, "unit": "inches" },
+            "fill": { "color": "#FFFFFF", "opacity": 1.0 },
+            "line": { "color": "#000000", "width": 0.1, "opacity": 1.0 }
+          },
+          {
+            "id": "content_shape_4",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rounded_rectangle",
+            "position": { "x": 2.0, "y": 3.0, "unit": "inches" },
+            "size": { "width": 9.33, "height": 4.5, "unit": "inches" },
+            "fill": { "color": "#FFFFFF", "opacity": 1.0 },
+            "line": { "color": "#000000", "width": 0.1, "opacity": 1.0 }
+          }
+        ]
+      },
+      {
+        "slide_number": 5,
+        "layout_type": "paragraph",
+        "elements": [
+          {
+            "id": "title_shape_5",
+            "type": "shape",
+            "role": "title",
+            "shape_type": "rounded_rectangle",
+            "position": { "x": 2.0, "y": 1.5, "unit": "inches" },
+            "size": { "width": 9.33, "height": 1.0, "unit": "inches" },
+            "fill": { "color": "#FFFFFF", "opacity": 1.0 },
+            "line": { "color": "#000000", "width": 0.1, "opacity": 1.0 }
+          },
+          {
+            "id": "content_shape_5",
+            "type": "shape",
+            "role": "content",
+            "shape_type": "rounded_rectangle",
+            "position": { "x": 2.0, "y": 3.0, "unit": "inches" },
+            "size": { "width": 9.33, "height": 4.5, "unit": "inches" },
+            "fill": { "color": "#FFFFFF", "opacity": 1.0 },
+            "line": { "color": "#000000", "width": 0.1, "opacity": 1.0 }
+          }
+        ]
+      }
+    ]
+  }

@@ -1,0 +1,45 @@
+{
+  "slides": [
+    {
+      "slide type": "Title slide",
+      "slide title": "Understanding Agentic AI",
+      "slide content": "**Agentic AI** represents the next generation of artificial intelligence, characterized by systems that act as autonomous agents. Unlike static models, these systems proactively pursue goals by interacting with their environment."
+    },
+    {
+      "slide type": "Bullet point slide",
+      "slide title": "Core Pillars of Autonomy",
+      "slide content": "- **Self-Correction**: The ability to identify errors in its own logic and fix them.\n- **Tool Use**: Can interact with external software, APIs, and databases to complete tasks.\n- **Reasoning**: Breaks down complex user requests into smaller, actionable steps."
+    },
+    {
+      "slide type": "Comparison slide",
+      "slide title": "Evolution: Chatbots vs. Agents",
+      "slide content": "| Feature | Standard Chatbot | Agentic AI |\n|---|---|---|\n|**Action**|Provides text responses only|Executes tasks and workflows|\n|**Planning**|Linear and reactive|Multi-step and strategic|\n|**Memory**|Limited to current session|Long-term context and learning|"
+    },
+    {
+      "slide type": "Paragraph slide",
+      "slide title": "The Planning Loop",
+      "slide content": "At the heart of an agentic system is a reasoning loop. The agent perceives a goal, creates a plan, executes the first step, and then evaluates the result. If the result is not what was expected, the agent adapts its plan in real-time until the goal is achieved."
+    },
+    {
+      "slide type": "Bullet point slide",
+      "slide title": "Practical Industry Applications",
+      "slide content": "- **Finance**: Autonomous agents that manage portfolios and execute trades based on news.\n- **Software**: AI 'coders' that can find bugs, write tests, and deploy fixes independently.\n- **Retail**: Personal shoppers that find the best deals and complete the checkout process."
+    },
+    {
+      "slide type": "Paragraph slide",
+      "slide title": "Human-in-the-Loop Integration",
+      "slide content": "While Agentic AI is designed for autonomy, high-stakes environments still require human oversight. 'Human-in-the-loop' systems allow the agent to perform the bulk of the work while pausing for human approval during critical decision points or high-value transactions."
+    },
+    {
+      "slide type": "Comparison slide",
+      "slide title": "Operational Efficiency",
+      "slide content": "| Metric | Manual Process | Agentic AI Process |\n|---|---|---|\n|**Speed**|Slow (Human speed)|High (Machine speed)|\n|**Consistency**|Variable based on fatigue|100% consistent execution|\n|**Complexity**|Limited by human bandwidth|Handles massive data scale|"
+    },
+    {
+      "slide type": "Paragraph slide",
+      "slide title": "The Roadmap Ahead",
+      "slide content": "The transition to agent-based AI will redefine how we interact with computers. Instead of telling a computer 'how' to do something, we will simply tell it 'what' we want to achieve. This shift from instruction-based to goal-based computing is the future of productivity."
+    }
+  ],
+  "summary": "Agentic AI is shifting the paradigm from reactive tools to proactive partners. By combining reasoning, tool-use, and self-correction, these autonomous agents can handle complex, multi-step workflows across various industries. While they offer immense gains in speed and consistency, the future of the technology relies on finding the perfect balance between autonomous execution and human oversight."
+}
